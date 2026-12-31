@@ -4,6 +4,28 @@ A weekly shopping list that keeps you within budget. Write items as fast as on p
 
 ![The list on a computer, with the budget on one side and items by category on the other](docs/screenshots/list-desktop.png)
 
+## Install on your phone
+
+Scan this code with your phone camera. The same code works for iPhone and Android.
+
+<img src="docs/install-qr.png" alt="QR code that opens the Grocery Budget app" width="220">
+
+Or open https://samehsamirismail.github.io/Shopping-Lists-App/
+
+On iPhone:
+
+1. Open the link in Safari.
+2. Tap Share, then "Add to Home Screen".
+3. Tap "Add".
+
+On Android:
+
+1. Open the link in Chrome.
+2. Open the menu, then tap "Install app" or "Add to Home screen".
+3. Confirm.
+
+Open the app from its new icon before you make your first list. It installs from the web page, so it is not in the App Store or Google Play. Once it has opened with a connection, it also works offline.
+
 ## Screenshots
 
 | Home | Plan | Edit an item |
