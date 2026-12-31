@@ -1,3 +1,5 @@
+<img src="public/icon-192.png" alt="" width="96">
+
 # Grocery Budget
 
 A weekly shopping list that keeps you within budget. Write items as fast as on paper, see the total as you go, and check them off in the shop. No account and no ads.

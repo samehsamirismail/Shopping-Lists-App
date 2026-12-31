@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="#5B1F52" d="M0 0h512v512H0z"/><rect x="112" y="128" width="288" height="128" rx="16" fill="#FFD84A"/><path stroke="#241A2B" stroke-width="28" stroke-linecap="round" d="M156 192h112M320 192h36"/><path stroke="#fff" stroke-width="28" stroke-linecap="round" d="M112 312h288"/><path stroke="#fff" stroke-opacity=".55" stroke-width="20" stroke-linecap="round" d="M112 376h176"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <path fill="#5B1F52" d="M0 0h512v512H0z"/>
+  <path fill="#FFD84A" d="M196 118h120a16 16 0 0 1 12 5l34 38a16 16 0 0 1 4 11v130H146V172a16 16 0 0 1 4-11l34-38a16 16 0 0 1 12-5z"/>
+  <circle cx="256" cy="150" r="13" fill="#5B1F52"/>
+  <path fill="none" stroke="#241A2B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" d="m212 212 32 32 58-62"/>
+  <path fill="#fff" d="M116 268h280a20 20 0 0 1 20 24l-20 96a28 28 0 0 1-27 22H143a28 28 0 0 1-27-22l-20-96a20 20 0 0 1 20-24z"/>
+  <path stroke="#5B1F52" stroke-width="18" stroke-linecap="round" d="M192 312v54M256 312v54M320 312v54"/>
+</svg>
